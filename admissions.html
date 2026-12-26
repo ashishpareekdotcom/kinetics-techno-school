@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions &amp; FAQs | Kinetics Techno School, Parbatsar</title>
+  <meta name="description" content="Apply for Session 2027–28 at Kinetics Techno School, Malas Gusaiyan, Parbatsar (Class 1st to 8th). View admission process, documents checklist, single lump-sum fee policy, and parent FAQs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #00427A;
+      --navy-dark: #002B52;
+      --amber: #F59E0B;
+      --amber-hover: #D97706;
+      --ice: #F0F5FA;
+      --white: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #CBD5E1;
+      --radius: 12px;
+      --shadow: 0 10px 25px rgba(0, 43, 82, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    .hindi {
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+      font-weight: 600;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      border: 2px solid transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-amber {
+      background-color: var(--amber);
+      color: var(--navy-dark);
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+
+    .btn-amber:hover {
+      background-color: var(--amber-hover);
+      color: var(--white);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-outline-white:hover {
+      background-color: var(--white);
+      color: var(--navy-dark);
+    }
+
+    .btn-outline-navy {
+      background-color: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .btn-outline-navy:hover {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    /* Header / Navbar */
+    .navbar {
+      background-color: var(--navy);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 16px rgba(0, 43, 82, 0.2);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.7rem 0;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--white);
+    }
+
+    .brand img {
+      height: 46px;
+      width: auto;
+      border-radius: 6px;
+    }
+
+    .brand-fallback {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #CBD5E1;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.93rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--amber);
+    }
+
+    .nav-cta {
+      padding: 0.55rem 1.15rem;
+      font-size: 0.88rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      color: var(--white);
+      font-size: 1.35rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Page Hero */
+    .page-hero {
+      background: linear-gradient(120deg, var(--navy-dark) 0%, var(--navy) 60%, #0B5394 100%);
+      color: var(--white);
+      padding: 4rem 0 3.6rem;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.65);
+      color: #FDE68A;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .page-hero h1 {
+      color: var(--white);
+      font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+    }
+
+    .page-hero h1 span {
+      color: var(--amber);
+    }
+
+    .page-hero .hindi {
+      color: #E2E8F0;
+      font-size: 1.05rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .page-hero p.lead {
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 720px;
+      margin: 0 auto 1.8rem;
+      font-size: 1.02rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    /* Generic Section */
+    section {
+      padding: 4.2rem 0;
+    }
+
+    .bg-white {
+      background-color: var(--white);
+    }
+
+    .bg-ice {
+      background-color: var(--ice);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.8rem;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      color: var(--amber-hover);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-header .hindi {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* 4-Step Process Grid */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 1.8rem 1.5rem;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--amber);
+      color: var(--navy-dark);
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* 2-Column Info Cards (Fees + Documents) */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .info-card {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .info-card.highlight {
+      border-left: 5px solid var(--amber);
+    }
+
+    .info-card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 0.72rem;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--amber-hover);
+      font-weight: 800;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    /* Logistics Strip (3 Cards) */
+    .logistics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .logistics-card {
+      background-color: var(--ice);
+      border: 1px solid #DCE7F3;
+      border-radius: var(--radius);
+      padding: 1.6rem;
+    }
+
+    .logistics-card h4 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .logistics-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    details.faq-item {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: var(--radius);
+      padding: 1.15rem 1.4rem;
+      box-shadow: 0 4px 12px rgba(0, 43, 82, 0.04);
+      transition: border-color 0.2s ease;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--navy);
+    }
+
+    details.faq-item summary {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.35rem;
+      color: var(--amber-hover);
+      font-weight: 700;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item p {
+      margin-top: 0.8rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid #E2E8F0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: linear-gradient(120deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .cta-banner h2 {
+      color: var(--white);
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      margin-bottom: 0.45rem;
+    }
+
+    .cta-banner .hindi {
+      color: var(--amber);
+      font-size: 1.02rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .cta-banner p {
+      color: #E2E8F0;
+      max-width: 640px;
+      margin: 0 auto 1.7rem;
+      font-size: 0.98rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .cta-phone {
+      margin-top: 1.2rem;
+      font-size: 0.94rem;
+      color: #CBD5E1;
+    }
+
+    .cta-phone a {
+      color: var(--amber);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #001F3D;
+      color: #CBD5E1;
+      padding: 2rem 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--amber);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-grid,
+      .logistics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--navy-dark);
+        flex-direction: column;
+        padding: 1.25rem;
+        gap: 1rem;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 3.1rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Kinetics Techno School Home">
+        <img src="kineticsTechnoSchool.jpg" alt="Kinetics Techno School Logo" onerror="this.style.display='none'; document.getElementById('brandFallback').style.display='flex';" />
+        <div id="brandFallback" class="brand-fallback" style="display:none;">
+          <span class="brand-name">KINETICS</span>
+          <span class="brand-sub">Techno School</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html" class="active">Admissions &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeki3lwj2hMLnarxEo_zt8bPSMTxb-y_7c0ZYH0zFuZP4eMWg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-amber nav-cta">Apply 2027–28</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="hero-badge">Session 2027–28 • Class 1st to 8th</span>
+      <h1>Simple, Transparent <span>Admissions</span></h1>
+      <p class="hindi">कक्षा 1 से 8 के लिए प्रवेश प्रक्रिया, फीस नीति और अभिभावकों के सामान्य प्रश्न।</p>
+      <p class="lead">
+        Because every classroom is strictly capped at <strong>10 students in lower classes</strong> and <strong>up to 20 students in upper classes</strong>, seats are allotted based on availability and a simple baseline skill assessment.
+      </p>
+      <div class="hero-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeki3lwj2hMLnarxEo_zt8bPSMTxb-y_7c0ZYH0zFuZP4eMWg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Fill Admission Enquiry Form</a>
+        <a href="tel:+919660454294" class="btn btn-outline-white">Call +91 96604 54294</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: 4-Step Admission Process -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Step-by-Step Process</span>
+        <h2>How Admission Works</h2>
+        <p>Four clear steps with zero hidden formalities or unexpected mid-session fees.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-num">1</div>
+          <h3>Submit Enquiry Form</h3>
+          <p>Fill out the quick online admission enquiry form or call/WhatsApp us on <strong>+91 96604 54294</strong> to check seat availability for your child's class.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">2</div>
+          <h3>Campus Visit &amp; Briefing</h3>
+          <p>Visit our peaceful campus in <strong>Malas Gusaiyan, Parbatsar</strong> to tour our smart classrooms and understand the single lump-sum fee and transport options.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">3</div>
+          <h3>Baseline Skill Assessment</h3>
+          <p>Your child completes a friendly, stress-free assessment to understand baseline skill levels aligned with government educational benchmarks.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">4</div>
+          <h3>Documents &amp; Confirmation</h3>
+          <p>Submit standard verification documents upon seat availability and complete the up-front single lump-sum fee to confirm enrollment.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Fee Policy & Documents Checklist -->
+  <section class="bg-ice">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Transparency First</span>
+        <h2>Fee Policy &amp; Required Documents</h2>
+        <p class="hindi">एकमुश्त पारदर्शी फीस और आवश्यक दस्तावेज़।</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card highlight">
+          <h3>🤝 Single Lump-Sum Fee Policy</h3>
+          <ul class="check-list">
+            <li><strong>One Clear Amount:</strong> A single lump-sum fee is communicated transparently at the time of admission.</li>
+            <li><strong>Zero Hidden Costs:</strong> No surprise charges, activity surcharges, or additional fees levied later during the academic year.</li>
+            <li><strong>No Extra Coaching Bills:</strong> Standard Rajasthan Board coursework and competitive foundation prep are included under one roof.</li>
+            <li><strong>Exact Fee Details:</strong> Contact us on <strong>+91 96604 54294</strong> or visit the campus for class-wise fee and transport/hostel details.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>📄 Verification Documents Checklist</h3>
+          <ul class="check-list">
+            <li><strong>Identity Proof:</strong> Student &amp; parent/guardian standard identity proof (e.g., Aadhaar card).</li>
+            <li><strong>Address Proof:</strong> Valid residential address proof.</li>
+            <li><strong>Date of Birth Certificate:</strong> Official birth certificate or equivalent age verification record.</li>
+            <li><strong>Previous School Records:</strong> Transfer Certificate / previous class report card (if transferring from another school).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Campus, Transport & Hostel -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Student Support &amp; Logistics</span>
+        <h2>Campus, Transport &amp; Hostel Facilities</h2>
+      </div>
+
+      <div class="logistics-grid">
+        <div class="logistics-card">
+          <h4>🌿 Peaceful Campus Setting</h4>
+          <p>Located away from urban noise in a natural environment at <strong>Malas Gusaiyan, Parbatsar</strong>, keeping students calm and focused.</p>
+        </div>
+
+        <div class="logistics-card">
+          <h4>🚌 Transport Coverage</h4>
+          <p>Comprehensive <strong>van and bus pickup facilities</strong> operate across the entire Parbatsar area for safe, convenient daily commuting.</p>
+        </div>
+
+        <div class="logistics-card">
+          <h4>🏠 On-Campus Hostel</h4>
+          <p><strong>Boarding accommodation</strong> is available on campus for students residing outside the Parbatsar area who cannot commute daily.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Top 10 Parent FAQs -->
+  <section id="faqs" class="bg-ice">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Parent FAQs</span>
+        <h2>Top 10 Frequently Asked Questions</h2>
+        <p class="hindi">अभिभावकों द्वारा सबसे अधिक पूछे जाने वाले प्रश्न।</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>1. Which classes does Kinetics Techno School offer?</summary>
+          <p>The school admits students from <strong>Class 1st through Class 8th</strong>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>2. What board affiliation and medium does the school follow?</summary>
+          <p>KTS is an <strong>English-medium</strong> school affiliated with the <strong>Rajasthan Board</strong>, and timings follow the official Rajasthan Board calendar.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>3. Does my child need outside evening tuitions?</summary>
+          <p>No. The school operates on an <strong>integrated school + coaching model</strong>, covering standard coursework alongside competitive exam preparation under one roof.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>4. Which competitive exams are covered in the curriculum?</summary>
+          <p>Students receive early foundation training and advanced study material for <strong>Olympiads, IIT JEE, NEET, and UPSC</strong>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>5. How many students are enrolled in each classroom?</summary>
+          <p>Class strengths are strictly capped for individual attention: <strong>a maximum of 10 students in lower grades</strong> and <strong>up to 20 students in upper grades</strong>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>6. Who leads the academic mentorship at KTS?</summary>
+          <p>Instruction is mentored by <strong>Shri Kirti Azad</strong> (ex-HOD Mathematics, Bansal Classes Kota), <strong>Mr. Ashish Pareek</strong> (IIT Bombay alumnus, ex-Aakash Institute Delhi), and <strong>Patron Shri Damodar Prasad Tiwari</strong> (former Principal with 30+ years of leadership).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>7. Is transportation available across Parbatsar?</summary>
+          <p>Yes, <strong>bus and van pickup facilities</strong> operate throughout the Parbatsar area.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>8. Are boarding options available for out-of-town students?</summary>
+          <p>Yes, the campus provides <strong>hostel accommodation</strong> for students living outside Parbatsar who cannot commute daily.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>9. Are there unexpected fees during the academic session?</summary>
+          <p>No. KTS charges a transparent, <strong>single lump-sum fee</strong> stated up-front at admission with zero hidden or mid-session fees.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>10. Where can students access digital study material and test series?</summary>
+          <p>Students have access to the <strong>Kinetics 360 mobile app</strong> for previous years' question papers and practice test series, complemented by dedicated <strong>YouTube channels</strong> and smart-enabled hybrid classrooms.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Reserve a Seat for Session 2027–28?</h2>
+      <p class="hindi">आज ही संपर्क करें या कैंपस विज़िट बुक करें।</p>
+      <p>
+        Reach out directly to check current seat availability in your child's class or fill out the enquiry form so our team can call you back.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeki3lwj2hMLnarxEo_zt8bPSMTxb-y_7c0ZYH0zFuZP4eMWg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Apply for 2027–28 Session</a>
+        <a href="https://wa.me/919660454294" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white">WhatsApp Us</a>
+      </div>
+      <div class="cta-phone">
+        Call / Enquiry: <a href="tel:+919660454294">+91 96604 54294</a> &nbsp;|&nbsp; 📍 Malas Gusaiyan, Parbatsar, Rajasthan
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <strong>Kinetics Techno School</strong> • Malas Gusaiyan, Parbatsar, Rajasthan • <a href="tel:+919660454294">+91 96604 54294</a></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions &amp; FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://play.google.com/store/apps/details?id=in.hindganit&hl=en_IN" target="_blank" rel="noopener noreferrer">Kinetics 360 App</a>
+        <a href="https://www.youtube.com/@KineticsClassesParbatsar" target="_blank" rel="noopener noreferrer">YouTube (Competitive)</a>
+        <a href="https://www.youtube.com/@KineticsClassesIITNEETBoards" target="_blank" rel="noopener noreferrer">YouTube (JEE/NEET)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

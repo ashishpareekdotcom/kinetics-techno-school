@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academics &amp; Programs | Kinetics Techno School, Parbatsar</title>
+  <meta name="description" content="Explore Academics at Kinetics Techno School, Malas Gusaiyan, Parbatsar — English-medium Rajasthan Board (Class 1st to 8th) with integrated Olympiad, IIT JEE, NEET & UPSC foundation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #00427A;
+      --navy-dark: #002B52;
+      --amber: #F59E0B;
+      --amber-hover: #D97706;
+      --ice: #F0F5FA;
+      --white: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #CBD5E1;
+      --radius: 12px;
+      --shadow: 0 10px 25px rgba(0, 43, 82, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    .hindi {
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+      font-weight: 600;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      border: 2px solid transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-amber {
+      background-color: var(--amber);
+      color: var(--navy-dark);
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+
+    .btn-amber:hover {
+      background-color: var(--amber-hover);
+      color: var(--white);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-outline-white:hover {
+      background-color: var(--white);
+      color: var(--navy-dark);
+    }
+
+    .btn-outline-navy {
+      background-color: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .btn-outline-navy:hover {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    /* Header / Navbar */
+    .navbar {
+      background-color: var(--navy);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 16px rgba(0, 43, 82, 0.2);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.7rem 0;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--white);
+    }
+
+    .brand img {
+      height: 46px;
+      width: auto;
+      border-radius: 6px;
+    }
+
+    .brand-fallback {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #CBD5E1;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.93rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--amber);
+    }
+
+    .nav-cta {
+      padding: 0.55rem 1.15rem;
+      font-size: 0.88rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      color: var(--white);
+      font-size: 1.35rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Page Hero */
+    .page-hero {
+      background: linear-gradient(120deg, var(--navy-dark) 0%, var(--navy) 60%, #0B5394 100%);
+      color: var(--white);
+      padding: 4rem 0 3.5rem;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.65);
+      color: #FDE68A;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .page-hero h1 {
+      color: var(--white);
+      font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+    }
+
+    .page-hero h1 span {
+      color: var(--amber);
+    }
+
+    .page-hero .hindi {
+      color: #E2E8F0;
+      font-size: 1.05rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .page-hero p.lead {
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 720px;
+      margin: 0 auto 1.6rem;
+      font-size: 1.02rem;
+    }
+
+    .hero-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F8FAFC;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* Generic Section */
+    section {
+      padding: 4.2rem 0;
+    }
+
+    .bg-white {
+      background-color: var(--white);
+    }
+
+    .bg-ice {
+      background-color: var(--ice);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.8rem;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      color: var(--amber-hover);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-header .hindi {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* Program Cards (2 Tracks) */
+    .track-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .track-card {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-top: 5px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 2.2rem 2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .track-card.featured {
+      border-top-color: var(--amber);
+    }
+
+    .track-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      background-color: var(--ice);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    .track-card.featured .track-tag {
+      background-color: #FEF3C7;
+      color: #92400E;
+    }
+
+    .track-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .track-sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .cap-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--navy);
+      color: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 8px;
+      margin-bottom: 1.3rem;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 0.72rem;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--amber-hover);
+      font-weight: 800;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background-color: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid #E2E8F0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid #E2E8F0;
+      font-size: 0.94rem;
+    }
+
+    thead th {
+      background-color: var(--navy);
+      color: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+
+    thead th.highlight {
+      background-color: var(--navy-dark);
+      color: var(--amber);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody td.feature {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    tbody td.kts-col {
+      background-color: #F8FBFF;
+      font-weight: 600;
+      color: var(--navy-dark);
+    }
+
+    /* 4-Card Methodology Grid */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.6rem;
+    }
+
+    .method-card {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: 0 4px 14px rgba(0, 43, 82, 0.05);
+    }
+
+    .method-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .method-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .method-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Competitive Foundation Strip */
+    .exam-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .exam-card {
+      background-color: var(--ice);
+      border: 1px solid #DCE7F3;
+      border-radius: var(--radius);
+      padding: 1.4rem 1.2rem;
+      text-align: center;
+    }
+
+    .exam-card h4 {
+      font-size: 1.08rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .exam-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Digital Support Bar */
+    .digital-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .digital-card {
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 14px rgba(0, 43, 82, 0.05);
+    }
+
+    .digital-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .digital-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.1rem;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: linear-gradient(120deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .cta-banner h2 {
+      color: var(--white);
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      margin-bottom: 0.45rem;
+    }
+
+    .cta-banner .hindi {
+      color: var(--amber);
+      font-size: 1.02rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .cta-banner p {
+      color: #E2E8F0;
+      max-width: 640px;
+      margin: 0 auto 1.7rem;
+      font-size: 0.98rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .cta-phone {
+      margin-top: 1.2rem;
+      font-size: 0.94rem;
+      color: #CBD5E1;
+    }
+
+    .cta-phone a {
+      color: var(--amber);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #001F3D;
+      color: #CBD5E1;
+      padding: 2rem 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--amber);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .track-grid,
+      .method-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .exam-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .digital-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--navy-dark);
+        flex-direction: column;
+        padding: 1.25rem;
+        gap: 1rem;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      .exam-grid,
+      .digital-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 3.1rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Kinetics Techno School Home">
+        <img src="kineticsTechnoSchool.jpg" alt="Kinetics Techno School Logo" onerror="this.style.display='none'; document.getElementById('brandFallback').style.display='flex';" />
+        <div id="brandFallback" class="brand-fallback" style="display:none;">
+          <span class="brand-name">KINETICS</span>
+          <span class="brand-sub">Techno School</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="academics.html" class="active">Academics</a></li>
+          <li><a href="admissions.html">Admissions &amp; FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeki3lwj2hMLnarxEo_zt8bPSMTxb-y_7c0ZYH0zFuZP4eMWg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-amber nav-cta">Apply 2027–28</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="hero-badge">Academics &amp; Programs • Class 1st to 8th</span>
+      <h1>Integrated Schooling. <span>Zero Evening Tuition.</span></h1>
+      <p class="hindi">एक ही छत के नीचे अंग्रेज़ी माध्यम स्कूली शिक्षा और प्रतियोगी परीक्षाओं की मजबूत नींव।</p>
+      <p class="lead">
+        Kinetics Techno School follows the <strong>English-medium Rajasthan Board</strong> syllabus and official school calendar—upgraded with smart hybrid classrooms, small capped batches, and early Olympiad &amp; competitive exam preparation.
+      </p>
+      <div class="hero-pills">
+        <span class="hero-pill">📚 Rajasthan Board (English-Medium)</span>
+        <span class="hero-pill">👥 Max 10–20 Students / Class</span>
+        <span class="hero-pill">🖥️ Smart Hybrid Classrooms</span>
+        <span class="hero-pill">📝 Continuous Low-Pressure Testing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Class-Wise Programs -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Class-Wise Structure</span>
+        <h2>Two Focused Learning Tracks</h2>
+        <p>Every classroom is strictly capped so teachers know each child's strengths, pace, and curiosity.</p>
+      </div>
+
+      <div class="track-grid">
+        <article class="track-card">
+          <div>
+            <span class="track-tag">Primary Wing</span>
+            <h3>Lower Classes</h3>
+            <p class="track-sub">Building strong language, number sense, and curiosity without rote memorization.</p>
+            <div class="cap-badge">👥 Max 10 Students per Batch</div>
+            <ul class="check-list">
+              <li>Complete <strong>English-medium Rajasthan Board</strong> curriculum following the official calendar.</li>
+              <li><strong>Audio-visual smart learning</strong> designed to strengthen cognitive development over rote learning.</li>
+              <li>Individual teacher attention in every period due to the strict 10-student limit.</li>
+              <li>Gentle, regular class assessments shared transparently with parents—zero exam pressure.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="track-card featured">
+          <div>
+            <span class="track-tag">Upper Primary &amp; Foundation</span>
+            <h3>Upper Classes (Up to Class 8th)</h3>
+            <p class="track-sub">Combining prescribed Board mastery with early Olympiad &amp; competitive exam readiness.</p>
+            <div class="cap-badge">👥 Up to 20 Students per Batch</div>
+            <ul class="check-list">
+              <li>Integrated <strong>School + Coaching</strong> model during regular school hours—no evening tuitions needed.</li>
+              <li>Advanced study material alongside the prescribed syllabus for <strong>Olympiads, IIT JEE, NEET &amp; UPSC</strong> foundations.</li>
+              <li>Concept-first teaching through <strong>Smart Boards, Projectors, TVs &amp; 24-hour internet</strong>.</li>
+              <li>Frequent topic-wise practice tests supported by the <strong>Kinetics 360 App</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Early Competitive Foundation Exams -->
+  <section class="bg-ice">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Future-Ready Curriculum</span>
+        <h2>Early Foundation Pathways</h2>
+        <p class="hindi">स्कूल स्तर से ही बड़ी प्रतियोगी परीक्षाओं की सही समझ और तैयारी।</p>
+      </div>
+
+      <div class="exam-grid">
+        <div class="exam-card">
+          <h4>Olympiads</h4>
+          <p>Logical reasoning, mathematical thinking, and conceptual depth beyond standard textbook exercises.</p>
+        </div>
+        <div class="exam-card">
+          <h4>IIT JEE Foundation</h4>
+          <p>Strong analytical groundwork in Mathematics and Science mentored by Kota &amp; IIT Bombay experts.</p>
+        </div>
+        <div class="exam-card">
+          <h4>NEET Foundation</h4>
+          <p>Early clarity in core Science fundamentals to make future medical preparation smooth and stress-free.</p>
+        </div>
+        <div class="exam-card">
+          <h4>UPSC Foundation</h4>
+          <p>Reading comprehension, general awareness, and structured thinking habits built gradually from school age.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Smart Teaching Methodology -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Teaching Methodology</span>
+        <h2>How Your Child Learns Every Day</h2>
+        <p>Four core principles guiding every classroom at Malas Gusaiyan, Parbatsar.</p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-card">
+          <div class="method-icon">🖥️</div>
+          <h3>Smart Hybrid Classrooms</h3>
+          <p>Every room is equipped with <strong>Smart Boards, Projectors, TVs, and 24-hour internet connectivity</strong> so complex concepts are explained visually using hybrid teaching methods.</p>
+        </div>
+
+        <div class="method-card">
+          <div class="method-icon">🧠</div>
+          <h3>Cognitive Development Over Rote Learning</h3>
+          <p>Especially for younger students, instruction uses <strong>audio-visual tools</strong> to build real understanding, memory, and reasoning skills rather than mindless memorization.</p>
+        </div>
+
+        <div class="method-card">
+          <div class="method-icon">📊</div>
+          <h3>Frequent, Continuous Assessment</h3>
+          <p>Instead of judging a child solely on high-stakes quarterly, half-yearly, or annual exams, students are evaluated through <strong>frequent, regular tests</strong> that identify gaps early.</p>
+        </div>
+
+        <div class="method-card">
+          <div class="method-icon">🌱</div>
+          <h3>Low-Pressure, Parent-Partnered Growth</h3>
+          <p>Progress is shared transparently with parents while ensuring neither staff nor parents put undue pressure on children—respecting each student's individual learning pace and interests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Integrated Model vs Regular Schooling -->
+  <section class="bg-ice">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Why It Matters</span>
+        <h2>KTS Integrated Model vs. Regular School + Coaching</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspect</th>
+              <th class="highlight">Kinetics Techno School</th>
+              <th>Typical School + Evening Tuition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="feature">Daily Schedule</td>
+              <td class="kts-col">All learning finished during school hours</td>
+              <td>School morning + separate evening tuition</td>
+            </tr>
+            <tr>
+              <td class="feature">Class Strength</td>
+              <td class="kts-col">Capped at 10 (lower) to 20 (upper) students</td>
+              <td>Often 40–60+ students per classroom</td>
+            </tr>
+            <tr>
+              <td class="feature">Competitive Prep</td>
+              <td class="kts-col">Integrated Olympiad, JEE, NEET &amp; UPSC foundation</td>
+              <td>Requires separate coaching &amp; extra fees</td>
+            </tr>
+            <tr>
+              <td class="feature">Evaluation Style</td>
+              <td class="kts-col">Frequent, low-pressure regular assessments</td>
+              <td>Focused mainly on annual/half-yearly exams</td>
+            </tr>
+            <tr>
+              <td class="feature">Fee Structure</td>
+              <td class="kts-col">Single lump-sum fee, zero hidden costs</td>
+              <td>Separate school, tuition &amp; mid-year charges</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Digital Learning Support -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Digital Learning Ecosystem</span>
+        <h2>Practice &amp; Revision Beyond the Classroom</h2>
+        <p>Enrolled students and external learners both benefit from our mobile app and curated YouTube channels.</p>
+      </div>
+
+      <div class="digital-grid">
+        <div class="digital-card">
+          <div>
+            <h3>Kinetics 360 App</h3>
+            <p>Previous years' question papers and practice test series for Olympiads, JEE, NEET, and UPSC.</p>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=in.hindganit&hl=en_IN" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">Open on Google Play</a>
+        </div>
+
+        <div class="digital-card">
+          <div>
+            <h3>Competitive Exams Channel</h3>
+            <p>Curated video lessons on <strong>Kinetics Classes Parbatsar</strong> to reinforce classroom learning.</p>
+          </div>
+          <a href="https://www.youtube.com/@KineticsClassesParbatsar" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">Visit YouTube Channel</a>
+        </div>
+
+        <div class="digital-card">
+          <div>
+            <h3>NEET, JEE &amp; Boards Channel</h3>
+            <p>Concept videos on <strong>Kinetics Classes IIT, NEET, Boards &amp; Olympiads</strong> for deeper mastery.</p>
+          </div>
+          <a href="https://www.youtube.com/@KineticsClassesIITNEETBoards" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">Watch Video Lessons</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Admissions Open for Session 2027–28 (Class 1st to 8th)</h2>
+      <p class="hindi">शैक्षणिक सत्र 2027–28 के लिए प्रवेश प्रारंभ (कक्षा 1 से 8 — सीमित सीटें)</p>
+      <p>
+        Admissions include a simple baseline skill assessment aligned with government benchmarks and are finalized based on seat availability (10–20 students per class).
+      </p>
+      <div class="cta-buttons">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeki3lwj2hMLnarxEo_zt8bPSMTxb-y_7c0ZYH0zFuZP4eMWg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Apply for 2027–28 Session</a>
+        <a href="tel:+919660454294" class="btn btn-outline-white">Book a Campus Visit</a>
+      </div>
+      <div class="cta-phone">
+        Call / Enquiry: <a href="tel:+919660454294">+91 96604 54294</a> &nbsp;|&nbsp; <a href="https://wa.me/919660454294" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <strong>Kinetics Techno School</strong> • Malas Gusaiyan, Parbatsar, Rajasthan • <a href="tel:+919660454294">+91 96604 54294</a></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions &amp; FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://play.google.com/store/apps/details?id=in.hindganit&hl=en_IN" target="_blank" rel="noopener noreferrer">Kinetics 360 App</a>
+        <a href="https://www.youtube.com/@KineticsClassesParbatsar" target="_blank" rel="noopener noreferrer">YouTube (Competitive)</a>
+        <a href="https://www.youtube.com/@KineticsClassesIITNEETBoards" target="_blank" rel="noopener noreferrer">YouTube (JEE/NEET)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
